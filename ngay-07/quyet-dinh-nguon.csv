@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Không có ô đồng ý riêng cho huấn luyện mô hình; điều khoản chung “cải thiện dịch vụ” không phải đồng ý theo từng mục đích (Luật 91/2025). Nhãn do nhân viên tuyển dụng CaseCo gán, tương quan điểm test với nhãn +0.42, nhưng chất lượng nhãn không thay được cơ sở pháp lý.",,"Hỏi Pháp chế: có thể xin đồng ý bổ sung từ ứng viên 2023–2024 để dùng lại 900 hồ sơ này không."
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng, không bật sẵn, nêu rõ “kể cả huấn luyện mô hình”; chỉ hồ sơ đã đồng ý được xuất. Nhãn do nhân viên tuyển dụng CaseCo gán, tương quan điểm test với nhãn +0.40.",phan_doi_huan_luyen=co,"Bỏ 23 hồ sơ đã phản đối huấn luyện (quyền phản đối). Nhãn vẫn là quyết định của người tuyển dụng nên có thể mang thiên lệch cũ: phải kiểm ở bước 2."
+S2_MOI_GIOI,LOAI,"Mua từ công ty môi giới, mục đích ban đầu không rõ, không có bằng chứng đồng ý. Nhãn do môi giới tự gán, tương quan điểm test với nhãn -0.11: nhãn gần như không liên quan tới năng lực.",,"Báo Pháp chế: dữ liệu cá nhân mua giá 120 triệu đồng không có bằng chứng đồng ý; xem xét việc tiếp tục lưu giữ và hóa đơn ở phòng Mua hàng."
+S3_DOI_TAC,LOAI,"Chuyển giao theo hợp đồng sáp nhập với mục đích “phục vụ vận hành”, không có đồng ý cho tuyển dụng hay huấn luyện. Nhãn là quyết định tuyển của hãng cũ theo tiêu chí khác CaseCo, dù tương quan +0.38.",,"Hỏi Pháp chế: phạm vi “dữ liệu phục vụ vận hành” trong hợp đồng sáp nhập có cho phép dùng lại để huấn luyện không."
