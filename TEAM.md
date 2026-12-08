@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được:
 ### @dungtran16042003-afk
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phần 3 (#3), Lab A bước 4–6 (PR #6). Viết mục 1, 3–7 của `datasheet.md` bằng số từ `ket-qua/so-lieu-datasheet.md`, chỉ ra nhãn của nhân viên tuyển dụng lặp lại thiên lệch theo khu vực, tuổi, giới tính và nêu 4 việc không được dùng tập dữ liệu. Chốt kết luận `DUNG_CO_DIEU_KIEN` và viết Y5 (kiểm và gán lại nhãn lệch, tỷ số duyệt ≥ 0,8) và Y6 (xử lý `nam_kinh_nghiem` bị trống, chênh lệch ≤ 5 điểm phần trăm theo giới). Review và approve PR #5 (Lab B) của @hann1holic. Có dùng trợ lý AI (Claude) để soạn nháp và chạy script kiểm; nhóm cần kiểm lại với số liệu, riêng mục 6 chưa đối chiếu ma trận truy cập Ngày 5 và hai mốc 10 ngày, 90 ngày ở mục 7 là đề xuất cần Pháp chế xác nhận.
+- Điều học được: Một nguồn có đồng ý hợp lệ vẫn chưa đủ để dùng. S1B_APP qua được cửa pháp lý nhưng nhãn vẫn lệch: tỉnh lân cận được duyệt 38% so với 57% dù điểm test gần bằng (73,0 so với 73,6), nên kết luận đúng là "dùng có điều kiện" chứ không phải "dùng được". Điều kiện chỉ có giá trị khi viết thành yêu cầu có con số và owner, ví dụ tỷ số ≥ 0,8 thay cho "phải công bằng", để mỗi phiên bản mô hình đều đo lại được.
