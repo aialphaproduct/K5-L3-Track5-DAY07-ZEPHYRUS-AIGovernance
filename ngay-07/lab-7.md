@@ -15,4 +15,5 @@
 - @thanhnt-da dùng Claude (Claude Code) cho Lab A bước 1–3: tóm tắt bằng chứng từng nguồn, soạn `can_cu`, mục 2 của `datasheet.md` và `ly_do` trong `quyet-dinh-thuoc-tinh.csv`. Quyết định giữ hay loại từng nguồn và bốn cột khó (`ho_ten`, `thiet_bi`, `nam_kinh_nghiem`, `khu_vuc`) do thành viên chọn; số liệu đã đối chiếu với `ket-qua/so-lieu-datasheet.md`.
 - Claude cũng gộp xung đột của PR #7 (giữ Y1–Y4 và Y5–Y6), sửa Y3 (owner là Trưởng phòng Tuyển dụng tài xế; tập kiểm định 195 hồ sơ từ 977 hồ sơ) và soạn nháp ghi chép này từ số liệu của nhóm; nhóm cần đọc lại trước khi nộp.
 - @hann1holic dùng Codex hỗ trợ Lab B bước 7–9: phân loại 14 phản hồi khảo sát, bổ sung 4 công cụ shadow AI, đối chiếu mức rủi ro theo luật cho 11 hệ thống và lập sổ 10 rủi ro (theo mục của bạn trong TEAM.md); cả ba script kiểm tra Lab B đều chạy qua.
+- @dungtran16042003-afk dùng Claude để soạn nháp mục 1, 3–7 của `datasheet.md`, kết luận và Y5, Y6, và chạy script kiểm (theo mục của bạn trong TEAM.md); mục 6 chưa đối chiếu ma trận truy cập Ngày 5, hai mốc 10 ngày và 90 ngày ở mục 7 cần Pháp chế xác nhận.
 - Thành viên khác có dùng trợ lý AI thì ghi thêm một dòng ở đây.
