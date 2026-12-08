@@ -1,12 +1,18 @@
 # Lab 7: ghi chép của nhóm
 
-**Nhóm:** …   **Thành viên có mặt:** …
+**Nhóm:** ZEPHYRUS (lớp E305)   **Thành viên có mặt:** @aialphaproduct, @thanhnt-da, @dungtran16042003-afk, @hann1holic (cả bốn đều có commit hoặc PR trong Lab 7)
 
 ## Ba câu hỏi
-1. Nguồn dữ liệu nào nhóm tranh luận lâu nhất trước khi quyết định? Điều gì làm nhóm chốt? …
-2. Số liệu nào trong ket-qua/so-lieu-datasheet.md làm nhóm bất ngờ nhất, và nó thay đổi quyết định nào? …
-3. Bỏ cột `gioi_tinh` có làm mô hình hết thiên lệch theo giới không? Dẫn một con số để trả lời. …
-4. Hệ thống nào có mức theo luật (NĐ 142) khác xa tác động nội bộ? Mục nào của Danh mục QĐ 33/2026 nhóm phải đọc kỹ phạm vi mới chốt được? …
+1. Nguồn dữ liệu nào nhóm tranh luận lâu nhất trước khi quyết định? Điều gì làm nhóm chốt? **S3_DOI_TAC** khó chốt nhất vì nhãn trông dùng được: tương quan điểm test với nhãn +0,38, gần bằng S1B (+0,40). Điều làm nhóm chốt `LOAI` là mục đích: dữ liệu được chuyển giao theo hợp đồng sáp nhập chỉ để "phục vụ vận hành", không có đồng ý cho huấn luyện, và nhãn là quyết định của hãng cũ theo tiêu chí khác CaseCo. Chất lượng nhãn không thay được cơ sở pháp lý (`ngay-07/quyet-dinh-nguon.csv`).
+2. Số liệu nào trong ket-qua/so-lieu-datasheet.md làm nhóm bất ngờ nhất, và nó thay đổi quyết định nào? Tỷ số tỷ lệ duyệt theo khu vực **0,66**: tỉnh lân cận được duyệt 38% so với 57%, dù điểm test gần bằng (73,0 so với 73,6). Con số này làm nhóm đưa `khu_vuc` sang `KIEM_DINH` thay vì làm đặc trưng, và viết điều kiện Y5 (kiểm và gán lại nhãn lệch, tỷ số ≥ 0,8) trước khi dùng tập.
+3. Bỏ cột `gioi_tinh` có làm mô hình hết thiên lệch theo giới không? Dẫn một con số để trả lời. **Không.** Tên đệm tách từ `ho_ten` đoán được giới tính hoàn toàn (**Cramér's V = 1,00**), và việc `nam_kinh_nghiem` bị trống cũng mang thông tin giới (V = 0,30; trống ở 25% hồ sơ Nữ so với 3% hồ sơ Nam). Nhãn đã lệch sẵn: Nữ được duyệt 48% so với Nam 54% dù điểm test cao hơn (75,4 so với 73,2). Vì vậy nhóm bỏ `ho_ten`, giữ `gioi_tinh` ở `KIEM_DINH` để còn đo được, và đặt Y6 cho dữ liệu thiếu.
+4. Hệ thống nào có mức theo luật (NĐ 142) khác xa tác động nội bộ? Mục nào của Danh mục QĐ 33/2026 nhóm phải đọc kỹ phạm vi mới chốt được? **A10 DriverFast**: theo luật là `THAP` nhưng tác động nội bộ `CAO` vì lọc cơ hội việc làm của ứng viên; A05, A08, A11 cũng vậy (`kiem_danh_muc_ai.py` báo 8 hệ thống THAP hoặc TRUNG_BINH theo luật nhưng tác động CAO). Mục phải đọc kỹ là **VI.5** (chấm điểm hồ sơ): tên mục gần với DriverFast, nhưng phạm vi chỉ áp cho quản lý nhà nước và dịch vụ công thuộc Bộ Xây dựng, nên tuyển dụng tư nhân không thuộc mục này.
 
 ## Câu hỏi nhóm mang sang Ngày 8
-- DriverFast không thuộc Danh mục QĐ 33/2026 nên theo luật là THAP, dù tác động lên ứng viên là CAO. Nếu muốn đề xuất bổ sung tuyển dụng vào Danh mục (NĐ 142 Điều 7 khoản 2, Điều 8 khoản 1), cần bằng chứng gì? Nhân viên tuyển dụng có giám sát thực chất (Điều 8 khoản 2 điểm b) không? …
+- DriverFast không thuộc Danh mục QĐ 33/2026 nên theo luật là THAP, dù tác động lên ứng viên là CAO. Nếu muốn đề xuất bổ sung tuyển dụng vào Danh mục (NĐ 142 Điều 7 khoản 2, Điều 8 khoản 1), cần bằng chứng gì? Nhân viên tuyển dụng có giám sát thực chất (Điều 8 khoản 2 điểm b) không? Bằng chứng nhóm đã có: nhãn lịch sử lệch theo khu vực (0,66) và tuổi (0,77) trên 977 hồ sơ, và giới tính đoán được qua tên đệm (V = 1,00). Giám sát hiện chưa chắc thực chất: nhân viên sẽ duyệt đề xuất của mô hình học từ chính nhãn của họ, nên nhóm đặt điều kiện rà soát độc lập 100% đề xuất loại trong pilot (risk register R01) và gán lại nhãn lệch (Y5). Câu hỏi cho Ngày 8: tỷ lệ đảo quyết định bao nhiêu thì coi là giám sát thực chất?
+
+## Trợ lý AI (theo RULES.md)
+- @thanhnt-da dùng Claude (Claude Code) cho Lab A bước 1–3: tóm tắt bằng chứng từng nguồn, soạn `can_cu`, mục 2 của `datasheet.md` và `ly_do` trong `quyet-dinh-thuoc-tinh.csv`. Quyết định giữ hay loại từng nguồn và bốn cột khó (`ho_ten`, `thiet_bi`, `nam_kinh_nghiem`, `khu_vuc`) do thành viên chọn; số liệu đã đối chiếu với `ket-qua/so-lieu-datasheet.md`.
+- Claude cũng gộp xung đột của PR #7 (giữ Y1–Y4 và Y5–Y6), sửa Y3 (owner là Trưởng phòng Tuyển dụng tài xế; tập kiểm định 195 hồ sơ từ 977 hồ sơ) và soạn nháp ghi chép này từ số liệu của nhóm; nhóm cần đọc lại trước khi nộp.
+- @hann1holic dùng Codex hỗ trợ Lab B bước 7–9: phân loại 14 phản hồi khảo sát, bổ sung 4 công cụ shadow AI, đối chiếu mức rủi ro theo luật cho 11 hệ thống và lập sổ 10 rủi ro (theo mục của bạn trong TEAM.md); cả ba script kiểm tra Lab B đều chạy qua.
+- Thành viên khác có dùng trợ lý AI thì ghi thêm một dòng ở đây.

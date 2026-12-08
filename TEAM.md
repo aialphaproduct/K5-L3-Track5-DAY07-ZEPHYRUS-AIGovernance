@@ -21,10 +21,12 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · vòng đời AI | | | |
-| Chu trình 2 · rủi ro AI | | | |
-| Chu trình 3 · yêu cầu kiểm được | | | |
-| Lab 7 | | | |
+| Chu trình 1 · vòng đời AI | @aialphaproduct | (không phân vai) | @aialphaproduct |
+| Chu trình 2 · rủi ro AI | @aialphaproduct | (không phân vai) | @aialphaproduct |
+| Chu trình 3 · yêu cầu kiểm được | @aialphaproduct | (không phân vai) | @aialphaproduct |
+| Lab 7 | @thanhnt-da (Lab A bước 1–3), @dungtran16042003-afk (Lab A bước 4–6), @hann1holic (Lab B bước 7–9) | @thanhnt-da (rà và merge PR #5, #6, #7) | Mỗi người chạy script của phần mình; @thanhnt-da chạy `python3 -m labkit` trên `main` |
+
+Nhóm không luân phiên vai theo từng chu trình mà chia Lab 7 thành bốn phần theo issue #1–#4 (xem cột Phân công). Bảng trên ghi theo commit và PR thực tế.
 
 ## INDIVIDUAL
 
