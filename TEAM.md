@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được:
 ### @thanhnt-da
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phần 2 (#2), Lab A bước 1–3. Quyết định nguồn trong `quyet-dinh-nguon.csv`: chỉ giữ S1B_APP và lọc 23 hồ sơ đã phản đối huấn luyện (còn 977 hồ sơ), loại S1A, S2, S3. Viết mục 2 Thành phần của `datasheet.md` bằng số từ `kiem_datasheet.py`, và quyết định 15 cột trong `quyet-dinh-thuoc-tinh.csv` (giới tính, tuổi, hôn nhân, khu vực để `KIEM_DINH`; bỏ `ho_ten`, `thiet_bi` vì là biến đại diện). Có dùng trợ lý AI (Claude) để đọc số liệu và soạn lý do; nhóm đã kiểm lại với `ket-qua/so-lieu-datasheet.md`.
+- Điều học được: Nhãn tốt chưa đủ để dùng một nguồn. S3 có tương quan điểm test với nhãn +0,38 nhưng vẫn phải loại vì dữ liệu chỉ được chuyển giao "phục vụ vận hành", không có đồng ý cho huấn luyện. Và bỏ một cột nhạy cảm không làm hết thiên lệch: tên đệm đoán được giới tính hoàn toàn (V = 1,00), còn tỉnh lân cận được duyệt 38% so với 57% dù điểm test gần bằng, nên phải giữ các cột đó riêng để còn đo được công bằng.
 ### @aialphaproduct
 
 - Việc đã làm:
